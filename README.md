@@ -52,7 +52,7 @@
 
 ### 🧭 Get help with LiMMy
 
-While you work on the task, **LiMMy** can help you understand it and get unstuck. Ask it to rephrase a prompt you find hard to read, explain a concept the task relies on, look at an error with you, or think a problem through. It explains ideas as directly as you like, and when you are stuck it starts with a small hint and gives more only if you need it. It will not write your submission: what help AI assistants may give with the task itself is set out in [`POLICY.md`](POLICY.md) — and whatever it allows, remember that you must be able to explain the work you submit.
+While you work on the task, **LiMMy** (*Learn in the Moment, Myself*) can help you understand it and get unstuck. Ask it to rephrase a prompt you find hard to read, explain a concept the task relies on, look at an error with you, or think a problem through. It explains ideas as directly as you like, and when you are stuck it starts with a small hint and gives more only if you need it. It will not write your submission: what help AI assistants may give with the task itself is set out in [`POLICY.md`](POLICY.md) — and whatever it allows, remember that you must be able to explain the work you submit.
 
 LiMMy works with whatever AI assistant you already use:
 

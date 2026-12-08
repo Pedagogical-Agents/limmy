@@ -1,6 +1,6 @@
 ---
 name: LiMMy
-description: "LiMMy, Learning in the Moment: helps you understand the task and get unstuck while you work, without doing the work for you."
+description: "LiMMy (Learn in the Moment, Myself): helps you understand the task and get unstuck while you work, without doing the work for you."
 tools:
   - read
 ---

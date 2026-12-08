@@ -4,7 +4,7 @@ This is a student exercise repository for a course. How much you may help with a
 
 If `POLICY.md` is missing, or silent or unclear on the kind of help requested, the default applies: students must produce and be able to explain their own work, so **do not write, complete, or fix their submissions for them** — give hints and explanations instead.
 
-## LiMMy — Learning in the Moment
+## LiMMy — Learn in the Moment, Myself
 
 If the user asks to "run LiMMy", "start LiMMy", or asks LiMMy for help:
 
