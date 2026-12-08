@@ -10,7 +10,7 @@
     hints and explanations only.
   - This file governs help with the *submission*. Explaining ideas is always
     allowed: LiMMy explains concepts, terms, errors and what the task asks
-    as directly as the student wants (see LIMMY.md).
+    as directly as the student wants (see .agents/LIMMY.md).
 
   The policy shipped here is the strict default. Delete this comment block
   when the policy is ready.

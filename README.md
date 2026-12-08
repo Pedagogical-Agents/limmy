@@ -18,9 +18,10 @@
      default (hints and explanations only); assistants follow whatever it
      says, and fall back to the strict default where it is silent.
   6. Keep the "Get help with LiMMy" section and the rigging files:
-     LIMMY.md, POLICY.md, AGENTS.md, CLAUDE.md, .claude/commands/limmy.md,
-     .github/agents/limmy.md. (CLAUDE.md only imports AGENTS.md, so edit
-     agent instructions in AGENTS.md.)
+     POLICY.md and AGENTS.md in the root, .agents/LIMMY.md,
+     .claude/CLAUDE.md, .claude/commands/limmy.md and
+     .github/agents/limmy.md. (.claude/CLAUDE.md only imports AGENTS.md, so
+     edit agent instructions in AGENTS.md.)
 
   Delete this comment block when the task is ready.
 -->
@@ -58,6 +59,6 @@ LiMMy works with whatever AI assistant you already use:
 
 - **VS Code / Codespaces with Copilot:** select the **LiMMy** agent in the Copilot Chat agent picker, or just ask: *"Run LiMMy"*.
 - **CLI agents (Claude Code, Codex, Gemini CLI, …):** open the agent in this repository and say *"Run LiMMy"* (in Claude Code you can also type `/limmy`).
-- **Web chat (ChatGPT, Claude, …):** paste the contents of [`LIMMY.md`](LIMMY.md) and [`POLICY.md`](POLICY.md) into the chat along with the task description and your work, then ask your question.
+- **Web chat (ChatGPT, Claude, …):** paste the contents of [`.agents/LIMMY.md`](.agents/LIMMY.md) and [`POLICY.md`](POLICY.md) into the chat along with the task description and your work, then ask your question.
 
 You can ask in any language. LiMMy is an early version; tell your teacher what works and what does not.

@@ -8,5 +8,5 @@ If `POLICY.md` is missing, or silent or unclear on the kind of help requested, t
 
 If the user asks to "run LiMMy", "start LiMMy", or asks LiMMy for help:
 
-1. Read [`LIMMY.md`](LIMMY.md) in the repository root.
+1. Read [`.agents/LIMMY.md`](.agents/LIMMY.md).
 2. Follow it — it defines how to help a learner understand the task and get unstuck without doing the work for them.
